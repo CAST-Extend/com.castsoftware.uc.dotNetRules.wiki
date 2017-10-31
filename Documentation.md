@@ -10,6 +10,59 @@ The rules are complaint with the folowing  CAST AIP versions:
 
 * CAIP 8.3.0
 
-# List of rules
+# List of rule
+
+## Rule 1
+
+### Description
+
+### Rationale
+
+### Scope
+
+### Output
+
+### Technology
+
+
+## Rule 2
+
+### Description
+
+### Rationale
+
+### Scope
+
+### Output
+
+### Technology
+
+## Rule 3
+
+### Description
+
+### Rationale
+
+### Scope
+
+### Output
+
+### Technology
+
+## Rule 4
+
+### Description
+
+### Rationale
+
+### Scope
+
+### Output
+
+### Technology
+
+
+
+
 
 

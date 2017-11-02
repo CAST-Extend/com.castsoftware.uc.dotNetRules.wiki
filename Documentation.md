@@ -12,17 +12,29 @@ The rules are complaint with the folowing  CAST AIP versions:
 
 # List of rule
 
-## Rule 1
+## Avoid busy databases
+
+
 
 ### Description
+This rule check all the applications that use databases directly, without the use of any framework.
 
 ### Rationale
+Many database systems can run code. Examples include stored procedures and triggers. Often, it's more efficient to perform this processing close to the data, rather than transmitting the data to a client application for processing. However, overusing these features can hurt performance, for several reasons:
+•  The database server may spend too much time processing, rather than accepting new client requests and fetching data. 
+•  A database is usually a shared resource, so it can become a bottleneck during periods of high use. 
+So in order to solve the issue it is recommended move processing from the database server into other application tiers. Ideally, you should limit the database to performing data access operations, using only the capabilities that the database is optimized for, such as aggregation in an RDBMS.
 
 ### Scope
 
+
 ### Output
 
+List of applications using the database directly, without the use of any framework.
+
 ### Technology
+
+.Net
 
 
 ## Rule 2

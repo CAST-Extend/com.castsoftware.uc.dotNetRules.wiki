@@ -88,17 +88,28 @@ This rule list the applications having extraneus fetching.
 
 .Net
 
-## Rule 4
+## Avoid having style values in the control markup, and instead set formatting values in CSS stylesheets
+
+
 
 ### Description
+the rule list all the applications having values in control markups and instead formating values in CSS stylesheets.
 
 ### Rationale
 
+Using CSS stylesheets increase the productivity as each control contains a lot of properties, that need to be updated all the time. 
+
 ### Scope
+
+the rule concerns entire application.
 
 ### Output
 
+the rule list the applications having style values in the control markup, and instead set formatting values in CSS stylesheets
+
 ### Technology
+
+.Net
 
 
 

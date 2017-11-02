@@ -37,17 +37,33 @@ List of applications using the database directly, without the use of any framewo
 .Net
 
 
-## Rule 2
+## Avoid Monolithic databases
 
 ### Description
 
+This rule detect all the applications having monolitic databases
+
 ### Rationale
+
+Modern systems often have additional functional and nonfunctional requirements, and need to store many heterogenous types of data, such as documents, images, cached data, queued messages, application logs, and telemetry.
+ 
+Following the traditional approach and putting all of this information into the same data store can hurt performance, for two main reasons:
+•	Storing and retrieving large amounts of unrelated data in the same data store can cause contention, which in turn leads to slow response times and connection failures.
+•	Whichever data store is chosen, it might not be the best fit for all of the different types of data, or it might not be optimized for the operations that the application performs. 
+In order to fix the issue, it is recommended to separate data according to its use. For each data set, select a data store that best matches how that data set will be used.
+
 
 ### Scope
 
+Number of applications
+
 ### Output
 
+This rule list the applications having access to monolitic databases.
+
 ### Technology
+
+.Net
 
 ## Rule 3
 

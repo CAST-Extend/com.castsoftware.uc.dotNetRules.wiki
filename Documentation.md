@@ -56,7 +56,7 @@ In order to fix the issue, it is recommended to separate data according to its u
 
 ### Scope
 
-Number of applications
+Number of applications.
 
 ### Output
 

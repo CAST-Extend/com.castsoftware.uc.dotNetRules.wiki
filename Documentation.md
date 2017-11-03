@@ -112,6 +112,14 @@ the rule list the applications having style values in the control markup, and in
 .Net
 
 
+# How to install the rules
+
+## Check the rules in Architecture Checker
+
+## Add the rules to your application
+
+
+
 
 
 
